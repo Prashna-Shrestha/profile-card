@@ -1,0 +1,37 @@
+body {
+    font-family: "Poppins", "sans-serif";
+    display: flex;
+    justify-content: center;
+    background-color: antiquewhite;
+}
+
+.profile-card {
+    max-width: 400px;
+    max-height: auto;
+    background-color: pink;
+    display: column;
+    text-align: center;
+    border-radius: 20px;
+    padding: 40px;
+}
+
+.photo {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 6px solid white;
+}
+
+p {
+    font-size: 24px;
+}
+
+h1 {
+    font-size: 38px;
+}
+
+.text {
+    margin-top: 10px;
+    font-style: italic;
+}
